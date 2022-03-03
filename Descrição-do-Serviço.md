@@ -1,4 +1,4 @@
-# Descrição do serviço:
+# Descrição do serviço
 
 ## Plataforma de venda de serviços de cunho doméstico
 
