@@ -1,4 +1,4 @@
-### Atividades de negocio ### 
+### Atividades de negócio ### 
 
 Cadastro na plataforma:
 
