@@ -9,5 +9,5 @@ Guilherme é um estudante de Ciências da Computação com um sonho de ter seu p
 * Lucca Bonsi Guarreschi
 Lucca é um estudante de Ciências da Computação que sempre foi interessado em trabalhar para start-ups e ajuda-las no desenvolvimento de seus próprios aplicativos.
 
-* Joâo Vitor Lisboa
+* João Vitor Lisboa
 João é um estudante de Ciências da Computação que abandonou seus estudos em engenharia mecânica para seguir carreira como programador e sonha em se tornar empreendedor.
