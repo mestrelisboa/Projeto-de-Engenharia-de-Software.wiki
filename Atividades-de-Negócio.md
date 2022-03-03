@@ -13,6 +13,7 @@ Sendo um prestador de serviço será necessário anexar seu currículo, Document
 # **Solicitação do Serviço:**
 Consumidor: 
 O Consumidor irá escolher a categoria de serviço que melhor cabe ao seu problema, após isso ele tirará fotos dos problemas com o seu celular e fará uma breve descrição do problema, depois disso ele colocará essas fotos e descrições na plataforma.
+
 Fornecedor:
 O fornecedor terá em sua face da plataforma todos os problemas relacionados aos seus respectivos problemas em um raio de distância da sua escolha, quando o fornecedor escolher um destes problemas ele passará o orçamento da solução para o consumidor e irá até a residência do consumidor resolvê-lo.
 
