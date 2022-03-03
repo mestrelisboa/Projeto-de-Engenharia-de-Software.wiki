@@ -1,7 +1,6 @@
+# Descrição do serviço:
 
-## Plataforma de venda de serviços de cunho doméstico.
-
-**# Descrição do serviço:**
+## Plataforma de venda de serviços de cunho doméstico
 
 Dentro de nossa plataforma será possível contratar serviços domésticos, como por exemplo: Limpeza, encanamento, eletricista, etc. de forma que tanto o solicitante quanto o prestador de serviço tenham uma boa experiência e eficiência em solicitar e prestar esse serviço.
 Através de um aplicativo será possível contratar os serviços de forma especifica, podendo optar por uma ou mais categorias de trabalho. Após realizado, ambas as partes vão avaliar a experiência e dar uma nota.
