@@ -1,5 +1,5 @@
 
-## Plataforma de venda de serviços de cunho doméstico.## 
+## Plataforma de venda de serviços de cunho doméstico.
 
 **# Descrição do serviço:**
 
