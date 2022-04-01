@@ -14,5 +14,5 @@
 ## Telas Destinadas ao Colaborador ## 
 ![Print tela 4](https://user-images.githubusercontent.com/64211510/161172320-967784a9-6279-41a2-89ad-080ea1f16e47.png)
 ![Print tela 5](https://user-images.githubusercontent.com/64211510/161172327-54f5b7ab-961f-47ec-97a8-07697a0d9c21.png)
-![Print tela 6](https://user-images.githubusercontent.com/64211510/161172334-9c1bc571-bcb6-4404-a7ab-74e1d5fda986.png)
+![Print telas 6 corrig](https://user-images.githubusercontent.com/64211510/161173695-808ae7d7-66a1-453a-9ef1-d896845233ca.png)
 
