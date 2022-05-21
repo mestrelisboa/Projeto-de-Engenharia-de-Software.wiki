@@ -13,7 +13,7 @@
 ## Dicionário de Dados
 
 ### Classe de Pessoa
-![image](https://user-images.githubusercontent.com/64211510/169669306-7e3a3727-cf50-45e0-b08f-eb818fdd82ab.png)
+![image](https://user-images.githubusercontent.com/64211510/169669443-7da305ba-7ae8-4094-b54d-ce3d43e900ee.png)
 
 ### Classe Prestador
 ![image](https://user-images.githubusercontent.com/64211510/169669329-9f5a6b6c-2708-4fea-a4e9-03201b77567f.png)
