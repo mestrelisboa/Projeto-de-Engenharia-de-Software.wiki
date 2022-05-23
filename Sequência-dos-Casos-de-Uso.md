@@ -9,7 +9,8 @@
 ![parte2 2DiagramaDeCasosDeUso](https://user-images.githubusercontent.com/64211510/169920824-86a0ee42-439d-425c-a05f-92b738528377.png)
 
 
-![parte3](https://user-images.githubusercontent.com/64211510/169920972-a330b195-9b63-4716-9907-03c5382d2b79.png)
+![parte3 2](https://user-images.githubusercontent.com/64211510/169921222-6dbefd4c-fca9-412a-8e58-c5af93aa87df.png)
+
 
 
 
