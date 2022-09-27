@@ -31,3 +31,18 @@ Murilo Gomes Munhoz 22.120.035-5
 
 ![DiagramaDeClasses](https://user-images.githubusercontent.com/64211510/187817288-2ef3086d-424c-42ca-b71a-89604a891893.jpeg)
 
+#Diagramas de Sequência
+
+### * Cadastro
+![diagramaSequencia-Cadastro drawio](https://user-images.githubusercontent.com/64211510/192650865-4c0e5bb9-e3ac-47bb-8b79-0e88db308b10.png)
+
+### * Serviço
+
+![diagramaSequencia-Servico drawio](https://user-images.githubusercontent.com/64211510/192650717-3376f454-d09b-448d-943f-f25dde3af984.png)
+
+### * Avaliação
+
+![diagramaSequencia-Avalia drawio](https://user-images.githubusercontent.com/64211510/192651128-9c788e96-f2ed-47b6-9e29-e3d111c7fa28.png)
+
+
+
