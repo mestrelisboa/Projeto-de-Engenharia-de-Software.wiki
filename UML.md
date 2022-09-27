@@ -43,7 +43,6 @@ Murilo Gomes Munhoz 22.120.035-5
 
 ### * Avaliação
 
-![diagramaSequencia-Avalia drawio](https://user-images.githubusercontent.com/64211510/192651128-9c788e96-f2ed-47b6-9e29-e3d111c7fa28.png)
-
+![diagramaSequencia-Avalia drawio (1)](https://user-images.githubusercontent.com/64211510/192653209-872413dd-d701-41b5-9219-7c16568dad73.png)
 
 
