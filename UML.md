@@ -45,4 +45,21 @@ Murilo Gomes Munhoz 22.120.035-5
 
 ![diagramaSequencia-Avalia drawio (1)](https://user-images.githubusercontent.com/64211510/192653209-872413dd-d701-41b5-9219-7c16568dad73.png)
 
+# Diagrama de Estados
+
+### * Cadastro
+
+![DiagramaEstadosFinal-Cadastro drawio](https://user-images.githubusercontent.com/64211510/194069366-7263f20a-5060-427e-aaf5-215478f6ce10.png)
+
+### * Serviço
+
+![DiagramaEstadosFinal-Serviço drawio](https://user-images.githubusercontent.com/64211510/194069456-77480e60-a6a4-449a-bf7b-f7fe1e209710.png)
+
+### * Pagamento
+
+![DiagramaEstadosFinal-Pagamento drawio](https://user-images.githubusercontent.com/64211510/194069527-28328e0d-5079-42a8-90b7-375e69b391cc.png)
+
+### * Avaliação
+
+![DiagramaEstadosFinal-Avaliação drawio](https://user-images.githubusercontent.com/64211510/194069482-e77723c4-7522-44b3-bea9-75ee9357928f.png)
 
