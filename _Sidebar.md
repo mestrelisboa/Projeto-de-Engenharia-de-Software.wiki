@@ -11,9 +11,9 @@
 
 
 **Diagrama de sequêcia** 
-* [**Sequência Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Cadastro)
-* [**Sequência Serviço**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Servi%C3%A7o)
-* [**Sequência Avaliação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Avalia%C3%A7%C3%A3o)
+* [**Sequência - Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Cadastro)
+* [**Sequência - Serviço**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Servi%C3%A7o)
+* [**Sequência - Avaliação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Avalia%C3%A7%C3%A3o)
 
 **Diagrama de estado** 
 
