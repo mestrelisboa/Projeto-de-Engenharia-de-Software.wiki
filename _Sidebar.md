@@ -1,0 +1,16 @@
+**LGC DOMESTICS** 
+
+* [**Home**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki)
+* [**Grupo**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Grupo)
+
+**Diagrama de sequêcia** 
+* [**Sequência CSU001**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Cadastro)
+* [**Sequência CSU002**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Servi%C3%A7o)
+* [**Sequência CSU003**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Sequ%C3%AAncia-Avalia%C3%A7%C3%A3o)
+
+***
+
+* [**Estado - Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Estados-Cadastro)
+
+
+***
