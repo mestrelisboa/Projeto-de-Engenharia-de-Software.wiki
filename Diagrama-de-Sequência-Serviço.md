@@ -1,0 +1,1 @@
+![DiagramaCadastro](https://user-images.githubusercontent.com/64211510/192650717-3376f454-d09b-448d-943f-f25dde3af984.png)
