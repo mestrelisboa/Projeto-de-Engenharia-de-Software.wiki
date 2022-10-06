@@ -29,7 +29,7 @@ Murilo Gomes Munhoz 22.120.035-5
 
 # Diagrama de Classes
 
-![DiagramaDeClasses](https://user-images.githubusercontent.com/64211510/187817288-2ef3086d-424c-42ca-b71a-89604a891893.jpeg)
+![diagramaDeClasse](https://user-images.githubusercontent.com/73204467/194324381-95a5c3c8-201e-456c-901c-074f74b6a522.jpg)
 
 # Diagramas de Sequência
 
