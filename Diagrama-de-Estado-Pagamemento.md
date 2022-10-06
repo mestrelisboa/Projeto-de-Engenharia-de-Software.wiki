@@ -1,0 +1,1 @@
+![DiagramaEstadoPagamento](https://user-images.githubusercontent.com/64211510/194069527-28328e0d-5079-42a8-90b7-375e69b391cc.png)
