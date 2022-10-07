@@ -6,6 +6,13 @@
 **Caso de Uso** 
 * [**Caso de Uso**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Caso-de-Uso---Destro)
 
+
+**Especificações de caso de uso** 
+* [**Especificação - Cadastro Usuário**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Especifica%C3%A7%C3%B5es-de-caso-de-uso-%7C-Cadastro)
+* [**Especificação - Serviço**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Especifica%C3%A7%C3%B5es-de-caso-de-uso-%7C-Servi%C3%A7o)
+* [**Especificação - Avaliação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Especifica%C3%A7%C3%B5es-de-caso-de-uso-%7C-Avalia%C3%A7%C3%A3o)
+
+
 **Diagrama de Classe** 
 * [**Diagrama de Classe**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Classe)
 
