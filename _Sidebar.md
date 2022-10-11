@@ -31,7 +31,7 @@
 
 **Diagrama de Atividade** 
 
-* [**Atividade - Operação completa**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade---Opera%C3%A7%C3%A3o-Completa)
+* [**Atividade - Operação completa**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade-%7C--Opera%C3%A7%C3%A3o-Completa)
 * [**Atividade - Pagamento**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade--%7C-Pagamento)
 * [**Atividade - Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade-%7C-Cadastro)
 
