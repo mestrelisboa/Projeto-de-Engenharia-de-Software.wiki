@@ -36,6 +36,12 @@
 * [**Atividade - Cadastro**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Atividade-%7C-Cadastro)
 
 
+
+**Diagrama de Componente** 
+
+* [**Componente**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-Componente)
+
+
 **Diagrama de Implantação** 
 
 * [**Implantação**](https://github.com/mestrelisboa/Projeto-de-Engenharia-de-Software/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
